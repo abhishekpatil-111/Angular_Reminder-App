@@ -1,0 +1,67 @@
+.app-container {
+  width: 360px;
+  margin: 50px auto;
+  text-align: center;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.time-box {
+  background: linear-gradient(135deg, #ff4d4d, #ff0000);
+  color: white;
+  padding: 18px;
+  border-radius: 10px;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.input-area {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.add-btn {
+  width: 100%;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.add-btn:hover {
+  background-color: #1976d2;
+}
+
+.reminder-list {
+  list-style: none;
+  padding: 0;
+}
+
+.reminder-list li {
+  background-color: #f2f2f2;
+  margin: 6px 0;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.crossed {
+  text-decoration: line-through;
+  color: gray;
+}

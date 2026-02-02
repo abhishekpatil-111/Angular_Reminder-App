@@ -1,0 +1,30 @@
+<div class="app-container">
+
+  <div class="time-box">
+    ⏰ {{ currentTime | date:'HH:mm:ss' }}
+  </div>
+
+  <div class="input-area">
+    <input
+      type="text"
+      placeholder="Enter reminder"
+      [(ngModel)]="reminderText"
+    />
+
+    <input
+      type="time"
+      [(ngModel)]="reminderTime"
+    />
+  </div>
+
+  <button class="add-btn" (click)="addReminder()">
+    Add Reminder
+  </button>
+
+  <ul class="reminder-list">
+    <li *ngFor="let r of reminders" [class.crossed]="r.crossed">
+      🕒 {{ r.time }} — {{ r.text }}
+    </li>
+  </ul>
+
+</div>
